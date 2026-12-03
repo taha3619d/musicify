@@ -1,4 +1,3 @@
-
 # Musicify 🎵
 
 An AI-powered music creation project exploring how artificial intelligence can support creative music experiences.
@@ -12,13 +11,12 @@ Musicify is an experimental project focused on combining technology and creativi
 - TypeScript
 - Vite
 - Tailwind CSS
-- [Add actual AI API/model used]
 
 ## Features
 
-- [Add implemented feature]
-- [Add implemented feature]
-- [Add implemented feature]
+- Interactive, web-based music creation experience
+- Built with TypeScript and Vite for a fast, modern workflow
+- Responsive interface styled with Tailwind CSS
 
 ## Getting Started
 
@@ -27,4 +25,6 @@ npm run dev
 
 ## Developer
 
-Mehedi Taha
+Md Mehedi Hossain
+GitHub: https://github.com/taha3619d
+LinkedIn: https://www.linkedin.com/in/md-mehedi-hossain-730537309/
